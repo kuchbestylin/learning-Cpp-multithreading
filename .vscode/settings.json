@@ -1,0 +1,18 @@
+{
+    "files.associations": {
+        "*.cpp": "cpp",
+        "iostream": "cpp",
+        "atomic": "cpp",
+        "ostream": "cpp",
+        "algorithm": "cpp",
+        "format": "cpp",
+        "numbers": "cpp",
+        "functional": "cpp",
+        "chrono": "cpp",
+        "iomanip": "cpp",
+        "future": "cpp",
+        "optional": "cpp",
+        "variant": "cpp",
+        "condition_variable": "cpp"
+    }
+}
